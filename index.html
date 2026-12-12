@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 
-  <script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=LkaEtQyMOigbaFCSf57Rb2x958HfKY51gwuUI4aZahmmFxWplkF-JjRJVhTCpkvNmcGTgzLhw8Li7vQpA-E7Emtkv5NBO_wKwVkRRTGWZ98PSwtqP1Ag6cgkId-ZClojZaoIcNjrW52B9qhGludI6QuIu1bGQAg6nZwX6OHOPvfVcLH2JKKTgNwUwJ3qA2rPnJ9vTJIa4G4D602jQzfX4Y2_OwsfNVib4LIDv1UXpkeRnV754Ue7dz1kJagVU6ffVzVvNEfgEeL8SSMDNRXNGwtt9-ybgwnrX-aprrq3L3egnuBJPXjo3N7zwMaiIKIzaC57XbGFGFRuCZy_F6-Upg" charset="UTF-8"></script><style>
+  <script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=yO7Jckgmedp7LBMDRvJQb8Lyb1Jx3XdM95X3sdlPIW3VLpmN6iCtWMdKPKBDR747MacC_JskYCYHhil5WVimQU2gPuzAMO8yf7ApkpXFas2iYa12LbRHX0Dm4lgle0IYZ7vz73fdbkiuSLgWSHSidoch84H5RpIO0RowgUXlmnvZbstJnCGIaXfWoEK7TUaA6XEKZmsKVJ6yWo8fz4C6mP0FQ0VA8E_fo9-WF3U8XOJrWFymGbq-iW93i1L_dul27qeeupJPKnJ4Zu2s66AmO2jCkhjeSKD08S9CkPWjLzhMDX0uz4kVZnJv-jWVvC0NriiQDc2Y2EzjiccUTngZYg" charset="UTF-8"></script><style>
     :root {
       --color-cream: #F4F0EA;       /* Молочный / Слоновая кость */
       --color-emerald: #1B3B2B;     /* Глубокий изумрудно-хвойный */
@@ -761,7 +761,43 @@
       font-size: 0.95rem;
       color: #a0a0a0;
       font-weight: 300;
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .jp-service-subtitle {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #e6c875;
+      margin: 1rem 0 0.55rem 0;
+      font-weight: 500;
+    }
+
+    .jp-service-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1.15rem 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.42rem;
+    }
+
+    .jp-service-list li {
+      position: relative;
+      padding-left: 1.05rem;
+      font-size: 0.9rem;
+      color: #cbd5e1;
+      font-weight: 300;
+      line-height: 1.45;
+    }
+
+    .jp-service-list li::before {
+      content: "✦";
+      position: absolute;
+      left: 0;
+      top: 0.05rem;
+      font-size: 0.65rem;
+      color: #cbb06a;
     }
 
     .jp-service-format {
@@ -1414,8 +1450,8 @@
     <div class="jp-hero-overlay"></div>
     <div class="jp-hero-content">
       <div class="jp-hero-subtitle" data-i18n="hero_subtitle">Консультации & Таро</div>
-      <h1 class="jp-hero-title" data-i18n="hero_title">Ответы на ключевые вопросы и восполнение ресурса</h1>
-      <p class="jp-hero-description" data-i18n="hero_desc">Персональные расклады и энергетические практики в формате конфиденциального личного диалога.</p>
+      <h1 class="jp-hero-title" data-i18n="hero_title">Clavis Arcanorum — ключ от мира тайн,</h1>
+      <p class="jp-hero-description" data-i18n="hero_desc">куда нельзя попасть случайно — только через внутреннюю трансформацию, выбор или испытание.</p>
       <a href="#jp-services" class="jp-btn-primary" data-i18n="hero_btn">Выбрать услугу</a>
     </div>
   </section>
@@ -1547,36 +1583,63 @@
         <!-- Услуга 2 -->
         <div class="jp-service-card">
           <div>
-            <h3 class="jp-service-title" data-i18n="srv2_title">Индивидуальная консультация</h3>
-            <p class="jp-service-desc" data-i18n="srv2_desc">Детальный разбор сложной ситуации или конкретной сферы жизни (отношения, карьера, кризис). Анализ причин и перспектив.</p>
+            <h3 class="jp-service-title" data-i18n="srv2_title">Разбор Тарологического портрета личности (Консультация)</h3>
+            <ul class="jp-service-list">
+              <li data-i18n="srv2_li1">Сильные и слабые стороны</li>
+              <li data-i18n="srv2_li2">Основные проработки</li>
+              <li data-i18n="srv2_li3">Таланты и миссии</li>
+              <li data-i18n="srv2_li4">Жизненный путь</li>
+              <li data-i18n="srv2_li5">Разбор в разрезе отношений с ближним кругом общения</li>
+            </ul>
+            <div class="jp-service-subtitle" data-i18n="srv2_topics_title">Темы запроса:</div>
+            <ul class="jp-service-list">
+              <li data-i18n="srv2_topic1">Понять себя и найти своё место в жизни;</li>
+              <li data-i18n="srv2_topic2">Разбор Родовых сценариев и их влияние на Вашу жизнь;</li>
+              <li data-i18n="srv2_topic3">Разбор какой-то конкретной ситуации, которая волнует в данный момент.</li>
+            </ul>
           </div>
           <div>
-            <div class="jp-service-format" data-i18n="srv2_format">Формат: Аудио/видео-разбор, персональный отчет или онлайн-встреча</div>
-            <a id="tg-link-2" href="https://t.me/jp_taro?text=Здравствуйте,%20Юля!%20Хочу%20записаться%20на%20Индивидуальную%20консультацию" target="_blank" class="jp-btn-card" data-i18n="btn_book">Записаться в Telegram</a>
+            <div class="jp-service-format" data-i18n="srv2_format">Длительность: 1 час</div>
+            <a id="tg-link-2" href="https://t.me/jp_taro?text=Здравствуйте,%20Юля!%20Хочу%20записаться%20на%20разбор%20Тарологического%20портрета%20личности" target="_blank" class="jp-btn-card" data-i18n="btn_book">Записаться в Telegram</a>
           </div>
         </div>
 
         <!-- Услуга 3 -->
         <div class="jp-service-card">
           <div>
-            <h3 class="jp-service-title" data-i18n="srv3_title">Личная консультация + Чистка</h3>
-            <p class="jp-service-desc" data-i18n="srv3_desc">Комплексный формат: персональный разбор вашего запроса в режиме реального времени и последующая энергетическая чистка.</p>
+            <h3 class="jp-service-title" data-i18n="srv3_title">Подбор даты</h3>
+            <p class="jp-service-desc" data-i18n="srv3_desc1">Для любого события важного в Вашей жизни можно подобрать дату, которая будет обладать определенными характеристиками, и привнесёт благоприятную энергия в данное событие для Вас.</p>
+            <p class="jp-service-desc" data-i18n="srv3_desc2">А также с помощью подобранной даты, можно откорректировать уже существующую ситуацию. Например, если дата свадьбы не была удачно подобрана, и привнесла в брак определенные сложности, можно подобрать дату подтверждения клятв или Венчания, тем самым внести корректировки в общую картину союза.</p>
           </div>
           <div>
-            <div class="jp-service-format" data-i18n="srv3_format">Формат: Очная встреча или онлайн-созвон</div>
-            <a id="tg-link-3" href="https://t.me/jp_taro?text=Здравствуйте,%20Юля!%20Хочу%20записаться%20на%20Личную%20консультацию%20%2B%20чистку" target="_blank" class="jp-btn-card" data-i18n="btn_book">Записаться в Telegram</a>
+            <div class="jp-service-format" data-i18n="srv3_format">Формат: Персональный расчёт + рекомендации в Telegram</div>
+            <a id="tg-link-3" href="https://t.me/jp_taro?text=Здравствуйте,%20Юля!%20Хочу%20записаться%20на%20Подбор%20даты" target="_blank" class="jp-btn-card" data-i18n="btn_book">Записаться в Telegram</a>
           </div>
         </div>
 
         <!-- Услуга 4 -->
         <div class="jp-service-card">
           <div>
-            <h3 class="jp-service-title" data-i18n="srv4_title">Дистанционная чистка</h3>
-            <p class="jp-service-desc" data-i18n="srv4_desc">Практика нейтрализации негативных воздействий, снятия тяжелых состояний и восстановления сил на расстоянии.</p>
+            <h3 class="jp-service-title" data-i18n="srv4_title">Энергетическая чистка, с последующим выставление защиты</h3>
+            <p class="jp-service-desc" data-i18n="srv4_desc1">Проводится дистанционно, продолжительность одного сеанса 30 минут.</p>
+            <p class="jp-service-desc" data-i18n="srv4_desc2">Во время сеанса происходит синхронизация энергий, очистка деструктивных и магических воздействий, при наличии подселенцев, идёт работа и с ними.</p>
+            <p class="jp-service-desc" data-i18n="srv4_desc3">После окончания работы ставится защита.</p>
           </div>
           <div>
-            <div class="jp-service-format" data-i18n="srv4_format">Формат: Дистанционная работа + индивидуальные рекомендации</div>
-            <a id="tg-link-4" href="https://t.me/jp_taro?text=Здравствуйте,%20Юля!%20Хочу%20записаться%20на%20Дистанционную%20чистку" target="_blank" class="jp-btn-card" data-i18n="btn_book">Записаться в Telegram</a>
+            <div class="jp-service-format" data-i18n="srv4_format">Формат: Дистанционно • Длительность сеанса: 30 минут</div>
+            <a id="tg-link-4" href="https://t.me/jp_taro?text=Здравствуйте,%20Юля!%20Хочу%20записаться%20на%20Энергетическую%20чистку%20с%20последующим%20выставлением%20защиты" target="_blank" class="jp-btn-card" data-i18n="btn_book">Записаться в Telegram</a>
+          </div>
+        </div>
+
+        <!-- Услуга 5 -->
+        <div class="jp-service-card">
+          <div>
+            <h3 class="jp-service-title" data-i18n="srv5_title">Подбор команды для бизнеса</h3>
+            <p class="jp-service-desc" data-i18n="srv5_desc">Разбор, имеющихся кандидатов, в разрезе способностей и пользы для Вашей компании. Кто какие роли играет, и что сможет привнести в общее дело. Кто принесет развитие, а кто из кандидатов несёт деструктив и разрушение в коллективе и бизнесе.</p>
+          </div>
+          <div>
+            <div class="jp-service-format" data-i18n="srv5_format">Формат: Разбор кандидатов и командных ролей • Консультация / Telegram</div>
+            <a id="tg-link-5" href="https://t.me/jp_taro?text=Здравствуйте,%20Юля!%20Хочу%20записаться%20на%20Подбор%20команды%20для%20бизнеса" target="_blank" class="jp-btn-card" data-i18n="btn_book">Записаться в Telegram</a>
           </div>
         </div>
       </div>
@@ -1655,8 +1718,8 @@
         nav_reviews: "Отзывы",
         nav_card: "Карта дня",
         hero_subtitle: "Консультации & Таро",
-        hero_title: "Ответы на ключевые вопросы и восполнение ресурса",
-        hero_desc: "Персональные расклады и энергетические практики в формате конфиденциального личного диалога.",
+        hero_title: "Clavis Arcanorum — ключ от мира тайн,",
+        hero_desc: "куда нельзя попасть случайно — только через внутреннюю трансформацию, выбор или испытание.",
         hero_btn: "Выбрать услугу",
         about_title: "Ваш проводник — Юля",
         about_p1: "В своей работе я объединяю аналитический подход тарологии и глубинную работу с практиками очищения. Моя задача — помочь вам обрести ясность в сложных ситуациях и вернуть внутреннюю опору.",
@@ -1680,15 +1743,26 @@
         srv1_title: "Экспресс-расклад",
         srv1_desc: "Быстрый и точный ответ на 1–2 конкретных вопроса: выбор решения, текущее состояние дел или совет карт.",
         srv1_format: "Формат: Голосовые сообщения + фото карт в Telegram",
-        srv2_title: "Индивидуальная консультация",
-        srv2_desc: "Детальный разбор сложной ситуации или конкретной сферы жизни (отношения, карьера, кризис). Анализ причин и перспектив.",
-        srv2_format: "Формат: Аудио/видео-разбор, персональный отчет или онлайн-встреча",
-        srv3_title: "Личная консультация + Чистка",
-        srv3_desc: "Комплексный формат: персональный разбор вашего запроса в режиме реального времени и последующая энергетическая чистка.",
-        srv3_format: "Формат: Очная встреча или онлайн-созвон",
-        srv4_title: "Дистанционная чистка",
-        srv4_desc: "Практика нейтрализации негативных воздействий, снятия тяжелых состояний и восстановления сил на расстоянии.",
-        srv4_format: "Формат: Дистанционная работа + индивидуальные рекомендации",
+        srv2_title: "Разбор Тарологического портрета личности (Консультация)",
+        srv2_li1: "Сильные и слабые стороны",
+        srv2_li2: "Основные проработки",
+        srv2_li3: "Таланты и миссии",
+        srv2_li4: "Жизненный путь",
+        srv2_li5: "Разбор в разрезе отношений с ближним кругом общения",
+        srv2_topics_title: "Темы запроса:",
+        srv2_topic1: "Понять себя и найти своё место в жизни;",
+        srv2_topic2: "Разбор Родовых сценариев и их влияние на Вашу жизнь;",
+        srv2_topic3: "Разбор какой-то конкретной ситуации, которая волнует в данный момент.",
+        srv2_format: "Длительность: 1 час",
+        srv3_title: "Подбор даты",
+        srv3_desc1: "Для любого события важного в Вашей жизни можно подобрать дату, которая будет обладать определенными характеристиками, и привнесёт благоприятную энергия в данное событие для Вас.",
+        srv3_desc2: "А также с помощью подобранной даты, можно откорректировать уже существующую ситуацию. Например, если дата свадьбы не была удачно подобрана, и привнесла в брак определенные сложности, можно подобрать дату подтверждения клятв или Венчания, тем самым внести корректировки в общую картину союза.",
+        srv3_format: "Формат: Персональный расчёт + рекомендации в Telegram",
+        srv4_title: "Энергетическая чистка, с последующим выставление защиты",
+        srv4_desc1: "Проводится дистанционно, продолжительность одного сеанса 30 минут.",
+        srv4_desc2: "Во время сеанса происходит синхронизация энергий, очистка деструктивных и магических воздействий, при наличии подселенцев, идёт работа и с ними.",
+        srv4_desc3: "После окончания работы ставится защита.",
+        srv4_format: "Формат: Дистанционно • Длительность сеанса: 30 минут",
         btn_book: "Записаться в Telegram",
         reviews_title: "Отзывы",
         rev1_text: "«Юля обладает невероятной проницательностью. Разбор помог мне увидеть ситуацию под совершенно другим углом и найти решение, которое я не замечала долгое время.»",
@@ -1699,9 +1773,13 @@
         footer_email: "Почта: j.p.tarolog@gmail.com",
         footer_copy: "© J.P. Все права защищены.",
         tg_msg_1: "Здравствуйте, Юля! Хочу записаться на Экспресс-расклад",
-        tg_msg_2: "Здравствуйте, Юля! Хочу записаться на Индивидуальную консультацию",
-        tg_msg_3: "Здравствуйте, Юля! Хочу записаться на Личную консультацию + чистку",
-        tg_msg_4: "Здравствуйте, Юля! Хочу записаться на Дистанционную чистку"
+        tg_msg_2: "Здравствуйте, Юля! Хочу записаться на разбор Тарологического портрета личности",
+        tg_msg_3: "Здравствуйте, Юля! Хочу записаться на Подбор даты",
+        srv5_title: "Подбор команды для бизнеса",
+        srv5_desc: "Разбор, имеющихся кандидатов, в разрезе способностей и пользы для Вашей компании. Кто какие роли играет, и что сможет привнести в общее дело. Кто принесет развитие, а кто из кандидатов несёт деструктив и разрушение в коллективе и бизнесе.",
+        srv5_format: "Формат: Разбор кандидатов и командных ролей • Консультация / Telegram",
+        tg_msg_4: "Здравствуйте, Юля! Хочу записаться на Энергетическую чистку с последующим выставлением защиты",
+        tg_msg_5: "Здравствуйте, Юля! Хочу записаться на Подбор команды для бизнеса"
       },
       en: {
         page_title: "J.P. — Tarot & Consultations",
@@ -1710,8 +1788,8 @@
         nav_reviews: "Testimonials",
         nav_card: "Card of the Day",
         hero_subtitle: "Consultations & Tarot",
-        hero_title: "Answers to Key Questions & Energy Restoration",
-        hero_desc: "Personal Tarot readings and energy cleansing practices in a format of a confidential one-on-one dialogue.",
+        hero_title: "Clavis Arcanorum — the key to a world of mysteries,",
+        hero_desc: "one cannot enter by chance — only through inner transformation, choice, or trial.",
         hero_btn: "Choose a Service",
         about_title: "Your Guide — Julia",
         about_p1: "In my practice, I combine an analytical approach to Tarot with deep energy cleansing rituals. My goal is to help you gain clarity in complex situations and restore your inner grounding.",
@@ -1735,15 +1813,26 @@
         srv1_title: "Express Reading",
         srv1_desc: "A quick, accurate answer to 1–2 specific questions: making a choice, assessing the current situation, or seeking guidance from the cards.",
         srv1_format: "Format: Voice messages + card photos via Telegram",
-        srv2_title: "Individual Consultation",
-        srv2_desc: "Detailed analysis of a complex situation or specific life area (relationships, career, personal crisis). Root causes and future outlook.",
-        srv2_format: "Format: Audio/video breakdown, personal report, or online call",
-        srv3_title: "Personal Session + Cleansing",
-        srv3_desc: "Comprehensive format: real-time personal reading of your request followed by a deep energy cleansing practice.",
-        srv3_format: "Format: In-person meeting or live online video call",
-        srv4_title: "Remote Energy Cleansing",
-        srv4_desc: "Practice aimed at neutralizing negative influences, relieving heavy emotional states, and restoring vitality from a distance.",
-        srv4_format: "Format: Remote energy work + personalized recommendations",
+        srv2_title: "Tarot Psychological Portrait Reading (Consultation)",
+        srv2_li1: "Strengths and vulnerabilities",
+        srv2_li2: "Core inner lessons to work through",
+        srv2_li3: "Talents and life missions",
+        srv2_li4: "Life path",
+        srv2_li5: "Analysis in the context of relationships with your inner circle",
+        srv2_topics_title: "Inquiry topics:",
+        srv2_topic1: "Understanding yourself and finding your place in life;",
+        srv2_topic2: "Exploring ancestral patterns and their impact on your life;",
+        srv2_topic3: "Unpacking a specific situation that concerns you right now.",
+        srv2_format: "Duration: 1 hour",
+        srv3_title: "Auspicious Date Selection",
+        srv3_desc1: "For any significant event in your life, it is possible to select a date with specific energetic qualities that will bring favorable energy into that occasion for you.",
+        srv3_desc2: "In addition, a carefully chosen date can help harmonize and adjust an existing situation. For instance, if a wedding date was not chosen auspiciously and brought certain challenges into the marriage, selecting a date for vow renewal or a church wedding can bring positive adjustments to the overall picture of the union.",
+        srv3_format: "Format: Personalized calculation + recommendations via Telegram",
+        srv4_title: "Energy Cleansing Followed by Setting Protection",
+        srv4_desc1: "Conducted remotely; one session lasts 30 minutes.",
+        srv4_desc2: "During the session, energy synchronization takes place along with clearing destructive and magical influences, and if attachments/entities are present, work is carried out with them as well.",
+        srv4_desc3: "Once the work is complete, protection is set.",
+        srv4_format: "Format: Remote • Session duration: 30 minutes",
         btn_book: "Book via Telegram",
         reviews_title: "Testimonials",
         rev1_text: "“Julia possesses incredible insight. The reading helped me view my situation from a completely new angle and find a solution I had overlooked for a long time.”",
@@ -1754,9 +1843,13 @@
         footer_email: "Email: j.p.tarolog@gmail.com",
         footer_copy: "© J.P. All rights reserved.",
         tg_msg_1: "Hello Julia! I would like to book an Express Reading",
-        tg_msg_2: "Hello Julia! I would like to book an Individual Consultation",
-        tg_msg_3: "Hello Julia! I would like to book a Personal Session + Cleansing",
-        tg_msg_4: "Hello Julia! I would like to book a Remote Energy Cleansing"
+        tg_msg_2: "Hello Julia! I would like to book a Tarot Psychological Portrait Reading",
+        tg_msg_3: "Hello Julia! I would like to book an Auspicious Date Selection",
+        srv5_title: "Team Selection for Business",
+        srv5_desc: "Analysis of existing candidates in terms of abilities and value for your company: what roles each person plays, what they can bring to the shared venture, who will drive growth, and which candidates bring destructiveness and disruption to the team and business.",
+        srv5_format: "Format: Candidate & team role analysis • Consultation / Telegram",
+        tg_msg_4: "Hello Julia! I would like to book Energy Cleansing Followed by Setting Protection",
+        tg_msg_5: "Hello Julia! I would like to book Team Selection for Business"
       },
       cz: {
         page_title: "J.P. — Konzultace & Tarot",
@@ -1765,8 +1858,8 @@
         nav_reviews: "Reference",
         nav_card: "Karta dne",
         hero_subtitle: "Konzultace & Tarot",
-        hero_title: "Odpovědi na klíčové otázky a obnovení vnitřní síly",
-        hero_desc: "Osobní výklady karet a energetické očistné praktiky formou důvěrného individuálního rozhovoru.",
+        hero_title: "Clavis Arcanorum — klíč ke světu tajemství,",
+        hero_desc: "kam nelze vstoupit náhodou — pouze skrze vnitřní proměnu, volbu nebo zkoušku.",
         hero_btn: "Vybrat službu",
         about_title: "Vaše průvodkyně — Julie",
         about_p1: "Ve své práci spojuji analytický přístup k tarologii s hlubokou prací s očistnými praktikami. Mým cílem je pomoci vám získat jasnost v náročných situacích a vrátit vám vnitřní oporu.",
@@ -1790,15 +1883,26 @@
         srv1_title: "Expresní výklad",
         srv1_desc: "Rychlá a přesná odpověď na 1–2 konkrétní otázky: rozhodování, aktuální stav věcí nebo rada karet.",
         srv1_format: "Formát: Hlasové zprávy + fotografie karet na Telegramu",
-        srv2_title: "Individuální konzultace",
-        srv2_desc: "Detailní rozbor složité situace nebo konkrétní oblasti života (vztahy, kariéra, krize). Analýza příčin a perspektiv.",
-        srv2_format: "Formát: Audio/video rozbor, osobní zpráva nebo online hovor",
-        srv3_title: "Osobní konzultace + Očista",
-        srv3_desc: "Komplexní formát: osobní rozbor vašeho dotazu v reálném čase a následná energetická očista.",
-        srv3_format: "Formát: Osobní setkání nebo online videohovor",
-        srv4_title: "Energetická očista na dálku",
-        srv4_desc: "Praktika zaměřená na neutralizaci negativních vlivů, uvolnění těžkých stavů a obnovu sil na dálku.",
-        srv4_format: "Formát: Práce na dálku + individuální doporučení",
+        srv2_title: "Rozbor tarotového portrétu osobnosti (Konzultace)",
+        srv2_li1: "Silné a slabé stránky",
+        srv2_li2: "Hlavní životní témata ke zpracování",
+        srv2_li3: "Talenty a poslání",
+        srv2_li4: "Životní cesta",
+        srv2_li5: "Rozbor v kontextu vztahů s nejbližším okolím",
+        srv2_topics_title: "Témata dotazu:",
+        srv2_topic1: "Porozumět sobě a najít své místo v životě;",
+        srv2_topic2: "Rozbor rodových vzorců a jejich vlivu na váš život;",
+        srv2_topic3: "Rozbor konkrétní situace, která vás v tuto chvíli trápí.",
+        srv2_format: "Délka: 1 hodina",
+        srv3_title: "Výběr příznivého data",
+        srv3_desc1: "Pro jakoukoli důležitou událost ve vašem životě lze vybrat datum se specifickými charakteristikami, které do dané události vnese příznivou energii.",
+        srv3_desc2: "Pomocí vhodně zvoleného data lze také korigovat již existující situaci. Například pokud datum svatby nebylo zvoleno šťastně a vneslo do manželství určité obtíže, lze vybrat datum obnovy slibů nebo církevního sňatku, a tím vnést harmonizaci do celkového obrazu svazku.",
+        srv3_format: "Formát: Osobní výpočet + doporučení na Telegramu",
+        srv4_title: "Energetická očista s následným nastavením ochrany",
+        srv4_desc1: "Provádí se na dálku, délka jednoho sezení je 30 minut.",
+        srv4_desc2: "Během sezení dochází k synchronizaci energií, očištění od destruktivních a magických vlivů a v případě přítomnosti přivtělených entit probíhá práce i s nimi.",
+        srv4_desc3: "Po skončení práce se nastavuje ochrana.",
+        srv4_format: "Formát: Na dálku • Délka sezení: 30 minut",
         btn_book: "Objednat přes Telegram",
         reviews_title: "Reference",
         rev1_text: "„Julie má neuvěřitelný vhled. Výklad mi pomohl podívat se na situaci ze zcela jiného úhlu a najít řešení, které jsem dlouho přehlížela.“",
@@ -1809,9 +1913,13 @@
         footer_email: "E-mail: j.p.tarolog@gmail.com",
         footer_copy: "© J.P. Všechna práva vyhrazena.",
         tg_msg_1: "Dobrý den, Julie! Rád(a) bych se objednal(a) na Expresní výklad",
-        tg_msg_2: "Dobrý den, Julie! Rád(a) bych se objednal(a) na Individuální konzultaci",
-        tg_msg_3: "Dobrý den, Julie! Rád(a) bych se objednal(a) na Osobní konzultaci + očistu",
-        tg_msg_4: "Dobrý den, Julie! Rád(a) bych se objednal(a) na Energetickou očistu na dálku"
+        tg_msg_2: "Dobrý den, Julie! Rád(a) bych se objednal(a) na rozbor tarotového portrétu osobnosti",
+        tg_msg_3: "Dobrý den, Julie! Rád(a) bych se objednal(a) na Výběr příznivého data",
+        srv5_title: "Výběr týmu pro podnikání",
+        srv5_desc: "Rozbor stávajících kandidátů z hlediska schopností a přínosu pro vaši firmu: jaké role kdo hraje, co může přinést do společného díla, kdo přinese rozvoj a kdo z kandidátů vnáší do týmu a podnikání destruktivitu a rozklad.",
+        srv5_format: "Formát: Rozbor kandidátů a týmových rolí • Konzultace / Telegram",
+        tg_msg_4: "Dobrý den, Julie! Rád(a) bych se objednal(a) na Energetickou očistu s následným nastavením ochrany",
+        tg_msg_5: "Dobrý den, Julie! Rád(a) bych se objednal(a) na Výběr týmu pro podnikání"
       }
     };
 
@@ -1830,7 +1938,7 @@
       });
 
       // Обновляем предзаполненные сообщения для Telegram
-      for (let i = 1; i <= 4; i++) {
+      for (let i = 1; i <= 5; i++) {
         const link = document.getElementById(`tg-link-${i}`);
         if (link && translations[lang][`tg_msg_${i}`]) {
           link.href = `https://t.me/jp_taro?text=${encodeURIComponent(translations[lang][`tg_msg_${i}`])}`;
